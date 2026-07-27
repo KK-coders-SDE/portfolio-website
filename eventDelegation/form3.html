@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+  <style>
+    form {
+      display: flex;
+      flex-direction: column; /* stack inputs vertically */
+      align-items: center;
+      gap: 10px;
+      max-width: 300px;
+      margin: auto;
+    }
+    input {
+      padding: 6px;
+      width: 100%;
+    }
+    button {
+      padding: 8px 12px;
+      cursor: pointer;
+    }
+    #Passworderror {
+      color: red;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <form action="">
+    <label for="UsernameInput">Username:</label>
+    <input id="UsernameInput" type="text" name="Username" placeholder="Username">
+
+    <label for="PasswordInput">Password:</label>
+    <input id="PasswordInput" type="password" name="Password" placeholder="Password">
+
+    <p id="Passworderror"></p>
+    <button type="submit">Submit</button>
+  </form>
+
+  <script src="./form3.js"></script>
+</body>
+</html>

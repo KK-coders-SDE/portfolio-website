@@ -1,0 +1,22 @@
+let body = document.body;
+
+console.log("firstChild:", body.firstChild);
+console.log("firstElementChild:", body.firstElementChild);
+console.log("firstChild.firstElementChild:", body.firstChild.firstElementChild);
+console.log("nextElementSibling:", body.nextElementSibling);
+console.log("nextSibling:", body.nextSibling);
+console.log("nodeName:", body.nodeName);
+console.log("nodeType:", body.nodeType);
+console.log("value:", body.value);
+console.log("nodeName.nodeType:", body.nodeName.nodeType);
+console.log("firstElementChild.ATTRIBUTE_NODE:", body.firstElementChild.ATTRIBUTE_NODE);
+console.log("previousElementSibling:", body.previousElementSibling);
+console.log("previousSibling:", body.previousSibling);
+console.log("previousElementSibling.previousSibling:", body.previousElementSibling.previousSibling);
+console.log("lastChild:", body.lastChild);
+console.log("lastElementChild:", body.lastElementChild);
+console.log("lastElementChild.lastChild:", body.lastElementChild.lastChild);
+let div=document.querySelector('div');
+console.log("parent element"+div.parentElement);
+console.log("previous sibling:"+div.previousElementSibling);
+console.log("previous elemnt sibling:"+div.previousElementSibling);

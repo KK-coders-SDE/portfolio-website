@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    header {
+      display: flex;
+      justify-content: center;
+      align-items: center; /* ✅ fixed */
+      border-bottom: 2px solid black; /* ✅ proper border */
+      padding: 10px;
+    }
+    #cardsContainer, #sup, #supply {
+      display: flex;
+      justify-content: space-around;
+      margin: 10px;
+    }
+    .card {
+      border: 1px solid #333;
+      padding: 15px;
+      text-align: center;
+      width: 200px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="logo"> <!-- ✅ fixed src -->
+  </header>
+
+  <div id="cardsContainer">
+    <div class="card">
+      <h2>Watch</h2>
+      <p>10000 Rs</p>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+
+  <div id="sup">
+    <div class="card">
+      <h2>TV</h2>
+      <p>100000 Rs</p>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+
+  <div id="supply">
+    <div class="card">
+      <h2>TV - LG OLED</h2>
+      <p>200000 Rs</p>
+      <button>Add to Cart</button>
+      <button type="button">Convert to EMI</button>
+    </div>
+  </div>
+  <script src="./delegation3.js"></script>
+</body>
+</html>

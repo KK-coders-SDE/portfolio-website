@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1><center>Login</center></h1>
+    <form action="" method="get">
+       <input type="text" id="UsernameInput" name="Username" placeholder="Enter Username"><br>
+       <input type="password" id="PasswordInput" name="Password" placeholder="Enter Password"><br>
+       <button type="submit">Submit</button>
+    </form>
+    <script>
+        let UsernameInput = document.getElementById("UsernameInput");
+        let PasswordInput = document.getElementById("PasswordInput");
+        let form = document.forms[0];
+
+        form.addEventListener("submit", (e) => {
+            e.preventDefault();
+            let username = UsernameInput.value.trim();
+            let password = PasswordInput.value.trim();
+
+            if (username !== "" && password !== "") {
+                localStorage.setItem('username', username);
+                localStorage.setItem('password', password);
+                location.pathname = "/navigation/home.html";
+            } else {
+                alert("Invalid credentials");
+            }
+        });
+    </script>
+</body>
+</html>

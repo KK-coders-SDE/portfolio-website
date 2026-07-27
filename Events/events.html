@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events Demo</title>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <button onclick="fun1()" type="button">Click</button>
+  <button ondblclick="fun3()" type="button">Double click</button>
+
+  <!-- Demo image -->
+  <img id="demoImg" src="https://picsum.photos/250/150" alt="demo"
+       onclick="imageClicked()" onmousedown="newimage()" onmouseout="loduimg()">
+
+  <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+
+  <input type="text" id="keydownInput" placeholder="keydown"><br>
+  <input type="text" id="keyupInput" placeholder="keyup"><br>
+
+  <!-- Video tag directly in HTML -->
+  <video id="demoVideo" width="320" height="240" controls>
+    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</body>
+</html>
